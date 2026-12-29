@@ -1,2 +1,6 @@
-/.vscode
-/log
+**/.vscode/
+__pycache__
+.pytest_cache/
+build/
+install/
+log/

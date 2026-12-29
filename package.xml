@@ -5,15 +5,25 @@
   <version>0.0.1</version>
   <description>Mapping Controller for epuck on Webots Simulator</description>
   <maintainer email="debby_nirwan@yahoo.com">Debby Nirwan</maintainer>
-  <license>Apache License 2.0</license>
+  <license>Apache-2.0</license>
   
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rcl_interfaces</exec_depend>
   <exec_depend>rclpy</exec_depend>
   <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
   <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>tf2_ros_py</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
   <exec_depend>python3-opencv</exec_depend>
-  <exec_depend>python-numpy</exec_depend>
-  <exec_depend>python3-scipy</exec_depend>
-  <exec_depend>webots_ros2</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>webots_ros2_epuck</exec_depend>
+  <!-- needed by the webots_ros2_driver supervisor, which doesn't declare it -->
+  <exec_depend>python3-pil</exec_depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>

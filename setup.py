@@ -1,3 +1,17 @@
+# Copyright 2021 Debby Nirwan
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+
 from setuptools import setup
 
 package_name = 'mapping_controller'
@@ -13,6 +27,8 @@ setup(
         ('share/' + package_name, ['launch/mapping_controller_launch.py']),
         ('share/' + package_name + '/resource',
             ['resource/random_bounce.yaml']),
+        ('share/' + package_name + '/resource',
+            ['resource/configs.rviz']),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -24,13 +40,12 @@ setup(
               'Simulation', 'Examples'],
     classifiers=[
         'Intended Audience :: Developers',
-        'License :: OSI Approved :: Apache Software License',
         'Programming Language :: Python',
         'Topic :: Software Development',
     ],
     description='Mapping Controller for epuck on Webots Simulator',
-    license='Apache License 2.0',
-    tests_require=['pytest'],
+    license='Apache-2.0',
+    extras_require={'test': ['pytest']},
     entry_points={
         'console_scripts': [
             'random_bounce = mapping_controller.random_bounce:main',
